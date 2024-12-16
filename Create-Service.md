@@ -1,28 +1,6 @@
 </p>
-<h2 class="western">Installation</h2>
-<p style="line-height: 100%; margin-bottom: 0in"><font face="Arial, sans-serif"><font size="2" style="font-size: 10pt"><span style="font-weight: normal">Installieren
 Sie Docker, wenn Sie das noch nicht getan haben.  <a href="https://docs.docker.com/engine/installation/">Details
 finden Sie unter https://docs.docker.com/engine/installation/</a></span></font></font></p>
-<p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
-<br/>
-
-</p>
-<p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
-<font face="Arial, sans-serif"><font size="2" style="font-size: 10pt">Ihr
-gekauftes  Docker Image ist in dem folgenden Repository verfügbar
-und wird beim Start automatisch heruntergeladen:</font></font></p>
-<p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
-<br/>
-
-</p>
-<ul>
-	<li><p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
-	<font face="Arial, sans-serif"><font size="2" style="font-size: 10pt">docker.swissqr.ch</font></font></p>
-</ul>
-<p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
-<br/>
-
-</p>
 <h2 class="western">Starten des Containers</h2>
 <h3 class="western">Direkt</h3>
 <p style="font-weight: normal; line-height: 100%; margin-bottom: 0in">
