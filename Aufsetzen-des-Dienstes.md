@@ -13,7 +13,7 @@ docker run --name swissqr-service -p9990:9990 docker.swissqr.ch/swissqr
 
 ### Mit Docker Compose
 
-Erstellen Sie ein docker-compose.yml file. Ersetzen Sie den fett markierten port (9990) duch einen anderen, falls dieser Port auf Ihrer Maschine belegt ist.
+Erstellen Sie eine __docker-compose.yml Datei__. Ersetzen Sie den fett markierten port (9990) duch einen anderen, falls dieser Port auf Ihrer Maschine belegt ist.
 
 
 docker-compose.yml
