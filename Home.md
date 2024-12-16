@@ -1,14 +1,14 @@
 ## Webservices
 
 - [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
+- [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
+- [Python REST Client (Andere Barcodes)](https://github.com/swissqr/swissqr/wiki/Python-REST-Client-2)
 - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
 - [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
 - [C REST Client](https://github.com/swissqr/swissqr/wiki/C---REST-Client)
 - [Pascal REST Client](https://github.com/swissqr/swissqr/wiki/Pascal-REST-Client)
 - [PHP REST Client mit Get](https://github.com/swissqr/swissqr/wiki/PHP-Rest-Client-mit-Get)
 - [PHP REST Client mit Post](https://github.com/swissqr/swissqr/wiki/PHP-Rest-Client-mit-Post)
-- [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
-- [Python REST Client (Andere Barcodes)](https://github.com/swissqr/swissqr/wiki/Python-REST-Client-2)
 - [Bulk Operationen](https://github.com/swissqr/swissqr/wiki/Bulk-Processing)
 
 ## Java Library
