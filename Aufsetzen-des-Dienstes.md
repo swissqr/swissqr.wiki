@@ -5,11 +5,13 @@ Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details find
 ## Starten des Containers
 
 ### Direkt
+```
 docker run --name swissqr-service -p9990:9990 docker.swissqr.ch/swissqr
+```
 
-### Docker Compose
+### Mit Docker Compose
 
-Erstellen Sie ein docker-compose file. Ersetzen Sie den fett markierten port (9990) duch einen anderen, falls dieser Port auf Ihrer Maschine belegt ist.
+Erstellen Sie ein docker-compose.yml file. Ersetzen Sie den fett markierten port (9990) duch einen anderen, falls dieser Port auf Ihrer Maschine belegt ist.
 
 
 docker-compose.yml
@@ -21,7 +23,7 @@ services:
       image: docker.swissqr.ch/swissqr
       container_name: swissqr
       ports:
-        - "9990:9990"
+        - "9990:__9990__"
       restart: always
 ```
 
