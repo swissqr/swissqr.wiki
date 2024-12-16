@@ -8,10 +8,6 @@ Mit Maven kann die Abhängigkeit folgendermassen definiert werden:
  &lt;artifactId&gt;jersey-client&lt;/artifactId&gt;
  &lt;version&gt;2.12&lt;/version&gt;
 &lt;/dependency&gt;</pre>
-<h2 id="SwissQR-Barcode-Check">Lizenzen</h2>
-Sie benötigen einen<span> </span><strong>Lizenzcode</strong>, um die folgenden Methoden aufzurufen. Wird kein Lizenzcode angegeben, werden Barcodes mit einem Test Icon generiert. Der Lizenzcode wird als Header Parameter ‚<span>licenseKey‘ übergeben. Bei http get Aufrufen kann er auch alternativ als get parameter übergeben werden. Wenn der Lizenzcode nicht gültig is, wird der Fehlercode 401 zurückgeliefert.</span>
-
-Lizenzen können über unseren <a href="https://swissqr.ch/shop/">Webshop</a><span> </span>gekauft werden.
 <h3></h3>
 <h3>Erstellen von einem Swiss QR Barcode</h3>
 Ein Swiss QR Code kann dann wie folgt erstellt werden:
