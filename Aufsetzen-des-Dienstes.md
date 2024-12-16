@@ -32,7 +32,7 @@ services:
 Starten Sie den Container mit 
 
 ```
-    docker-compose up 
+    docker compose up 
 ``` 
 
 ### Überprüfen der Funktionalität
