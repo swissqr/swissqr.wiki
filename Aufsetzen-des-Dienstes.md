@@ -1,4 +1,4 @@
-Der SwissQR Webservice wird mit Hilfe von Docker installier und gestarted.
+Der __SwissQR Webservice__ wird mit Hilfe von __Docker__ zur Verfügung gestellt und gestarted.
 
 ## Installation
 
