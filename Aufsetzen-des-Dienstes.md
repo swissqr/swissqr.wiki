@@ -1,3 +1,5 @@
+Der SwissQR Webservice wird mit Hilfe von Docker installier und gestarted.
+
 ## Installation
 
 Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details finden Sie unter https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/)
