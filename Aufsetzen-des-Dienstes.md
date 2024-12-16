@@ -48,5 +48,7 @@ Sie können den Service mit folgendem Befehl beenden
 Sie können nun die Funktionalität mit einem Webbrowser z.B. mit der folgenden URL testen:
 
 ```
-	http://localhost:9990/service/basic/ping```
+	http://localhost:9990
 ```
+Wenn HTTPS als "Schemes" selektiert ist, wählen sie HTTP...
+
