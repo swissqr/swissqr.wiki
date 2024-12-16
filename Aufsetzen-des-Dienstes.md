@@ -34,6 +34,14 @@ Starten Sie den Container mit
 ```
     docker compose up 
 ``` 
+oder wenn Sie den Service als Deamon im Hintergrund laufen lassen wollen mit
+```
+    docker compose up -d
+``` 
+Sie können den Service mit folgendem Befehl beenden
+```
+    docker compose down
+``` 
 
 ### Überprüfen der Funktionalität
 
