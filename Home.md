@@ -1,2 +1,3 @@
 - [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
 - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
+- [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
