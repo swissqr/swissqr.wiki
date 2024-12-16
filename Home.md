@@ -1,1 +1,1 @@
-Welcome to the swissqr wiki!
+- Aufsetzen des Dienstes
