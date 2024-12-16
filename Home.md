@@ -1,5 +1,4 @@
 - [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
-
 - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
 - [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
 - [Java Library](https://github.com/swissqr/swissqr/wiki/Java-Library)
@@ -9,5 +8,4 @@
 - [PHP REST Client mit Post](https://github.com/swissqr/swissqr/wiki/PHP-Rest-Client-mit-Post)
 - [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
 - [Python REST Client (Andere Barcodes)](https://github.com/swissqr/swissqr/wiki/Python-REST-Client-2)
-
 - [Bulk Operationen](https://github.com/swissqr/swissqr/wiki/Bulk-Processing)
