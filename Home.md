@@ -1,1 +1,1 @@
-- [Aufsetzen des Dienstes](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
+- [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
