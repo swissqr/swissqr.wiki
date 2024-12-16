@@ -1,1 +1,1 @@
-- Aufsetzen des Dienstes
+- [Aufsetzen des Dienstes](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
