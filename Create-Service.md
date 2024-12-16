@@ -1,6 +1,6 @@
 ## Installation
 
-Installieren Sie Docker, wenn Sie das noch nicht getan haben.  [Details finden Sie unter https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/)
+Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details finden Sie unter https://docs.docker.com/engine/installation/](https://docs.docker.com/engine/installation/)
 
 ## Starten des Containers
 
