@@ -51,5 +51,5 @@ Sie können nun die Funktionalität mit einem Webbrowser z.B. mit der folgenden 
 ```
 	http://localhost:9990
 ```
-Wenn HTTPS als "Schemes" selektiert ist, wählen sie HTTP...
+Wenn HTTPS als "Schemes" selektiert ist, ändern Sie die Einstellung auf HTTP!
 
