@@ -1,4 +1,4 @@
-## Preconditions
+## Voraussetzungen
 
 - [Development Tools](https://github.com/swissqr/swissqr/wiki/Preconditions)
 
