@@ -13,7 +13,7 @@ docker image ls
 
 # Deploy New Images
 
-Push image to Dockerhub (only by swissqr user)
+Push image to Dockerhub (only by swissqr user, otherwise replace the first swissqr with your own Dockerhub userid)
 ```
 docker push swissqr/swissqr
 ```
