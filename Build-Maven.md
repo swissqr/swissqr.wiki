@@ -1,8 +1,3 @@
-# Preconditions
-You need to have Java and Maven installed.
-I was using
-- openjdk 11.0.13 
-- Apache Maven 3.9.9
 
 # Most important Maven Commands
 
