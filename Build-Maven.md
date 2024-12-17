@@ -1,6 +1,6 @@
 # Most important Maven Commands
 
-use mvn package to build a new jar
+use ```mvn package``` to build a new jar
 
 - [mvn clean](https://www.digitalocean.com/community/tutorials/maven-commands-options-cheat-sheet#mvn-clean)
 - [mvn compiler:compile](https://www.digitalocean.com/community/tutorials/maven-commands-options-cheat-sheet#mvn-compiler-compile)
