@@ -17,5 +17,5 @@
 
 ## Build Instructions
 
-- Java 
+- [Maven/Java](https://github.com/swissqr/swissqr/wiki/Build-Maven) 
 - Docker
