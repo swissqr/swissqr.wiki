@@ -1,3 +1,7 @@
+## Preconditions
+
+- [Development Tools](https://github.com/swissqr/swissqr/wiki/Preconditions)
+
 ## Webservices
 
 - [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
