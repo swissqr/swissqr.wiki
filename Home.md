@@ -1,7 +1,7 @@
 
 ## Webservices
 
-- [Aufsetzen der Webservices / Quick Start](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
+- [Quick Start / Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
 - [Bulk Operationen](https://github.com/swissqr/swissqr/wiki/Bulk-Processing)
 
 - Beispiele
