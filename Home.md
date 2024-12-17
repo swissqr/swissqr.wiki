@@ -14,3 +14,8 @@
 ## Java Library
 
 - [Java Library](https://github.com/swissqr/swissqr/wiki/Java-Library)
+
+## Build Instructions
+
+- Java 
+- Docker
