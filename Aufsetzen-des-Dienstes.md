@@ -44,7 +44,7 @@ Sie können den Service mit folgendem Befehl beenden
 docker run --name swissqr-service -p9990:9990 docker.swissqr.ch/swissqr
 ```
 
-### Überprüfen der Funktionalität
+## Überprüfen der Funktionalität
 
 Sie können nun die Funktionalität mit einem Webbrowser z.B. mit der folgenden URL testen:
 
