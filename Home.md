@@ -18,6 +18,6 @@
 
 ## Build Instructions
 
-- [Development Tools](https://github.com/swissqr/swissqr/wiki/Preconditions)
+- [Development Tools](https://github.com/swissqr/swissqr/wiki/Development-Tools)
 - [Maven/Java](https://github.com/swissqr/swissqr/wiki/Build-Maven) 
 - [Docker](https://github.com/swissqr/swissqr/wiki/Build-Docker)
