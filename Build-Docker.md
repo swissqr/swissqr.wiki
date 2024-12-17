@@ -11,7 +11,7 @@ List images
 docker image ls
 ```
 
-# Deploy New Image
+# Deploy New Images
 
 Push image to Dockerhub (only by swissqr user)
 ```
