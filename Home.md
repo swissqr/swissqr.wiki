@@ -1,6 +1,3 @@
-## Voraussetzungen
-
-- [Development Tools](https://github.com/swissqr/swissqr/wiki/Preconditions)
 
 ## Webservices
 
@@ -21,5 +18,6 @@
 
 ## Build Instructions
 
+- [Development Tools](https://github.com/swissqr/swissqr/wiki/Preconditions)
 - [Maven/Java](https://github.com/swissqr/swissqr/wiki/Build-Maven) 
 - [Docker](https://github.com/swissqr/swissqr/wiki/Build-Docker)
