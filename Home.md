@@ -1,7 +1,7 @@
 
 ## Webservices
 
-- [Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
+- [Aufsetzen der Webservices / Quick Start](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
 - [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
 - [Python REST Client (Andere Barcodes)](https://github.com/swissqr/swissqr/wiki/Python-REST-Client-2)
 - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
