@@ -1,9 +1,9 @@
 Installieren Sie die folgenden Entwickungstools:
 
-- Java (e.g openjdk 11.0.25)
-- Maven (e.g. 3.9.9)	 
-- Docker (e.g. 27.4.0,)
-- VS-Code (optionally)
+- __Java__ (e.g openjdk 11.0.25)
+- __Maven__ (e.g. 3.9.9)	 
+- __Docker__ (e.g. 27.4.0,)
+- __VS-Code__ (optionally)
 
 
 Ich empfehle jeweils die neuesten Versionen zu benutzen.
