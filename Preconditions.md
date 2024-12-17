@@ -1,5 +1,6 @@
-You need to have the following installed in your envoironement
+Please install the following Development Tools
 
 - Java
 - Maven
 - Docker
+- VS-Code (optionally)
