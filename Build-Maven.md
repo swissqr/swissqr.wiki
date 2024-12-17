@@ -9,5 +9,7 @@ use ```mvn package``` to build a new jar
 
 # Update Javadoc (in doc folder)
 
+```
 cd doc
 ./doc-update.sh
+```
