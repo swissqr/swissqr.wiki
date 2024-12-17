@@ -1,6 +1,6 @@
 # Preconditions
 
-Build the jar library first with Maven.
+Build the jar library first with Maven: Check the date/time of the jar file in the docker directory to make sure that you use the latest updates.
 
 # Build New Image
 
