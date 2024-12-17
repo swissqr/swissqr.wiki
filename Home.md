@@ -19,6 +19,8 @@
 
 ## Build Instructions
 
+Die folgenden Informationen sind nur relevant, wenn Sie die Lösung ändern oder erweitern wollen.
+
 - [Development Tools](https://github.com/swissqr/swissqr/wiki/Development-Tools)
 - [Maven/Java](https://github.com/swissqr/swissqr/wiki/Build-Maven) 
 - [Docker](https://github.com/swissqr/swissqr/wiki/Build-Docker)
