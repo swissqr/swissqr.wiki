@@ -2,7 +2,7 @@ Der __SwissQR Webservice__ wird mit Hilfe von __Docker__ zur Verfügung gestellt
 
 ## Installation
 
-Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details finden Sie unter hier](https://docs.docker.com/engine/installation/)
+Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details finden Sie unter hier](https://docs.docker.com/engine/installation/). Wenn Sie den Service nicht auf einem lokalen Rechner installieren wollen, empfehle ich einen externen Coud Service Provider zu Benutzen: e.g. [Digital Ocean](https://www.digitalocean.com) 
 
 ## Starten des Containers
 
