@@ -1,3 +1,6 @@
+# Preconditions
+You need to have Java and Maven installed.
+
 # Most important Maven Commands
 
 use ```mvn package``` to build a new jar
