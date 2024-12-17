@@ -15,6 +15,6 @@ mvn install
 # Update Javadoc (in doc folder)
 
 ```
-cd doc
-./doc-update.sh
+mvn javadoc:javadoc
+cp -r target/reports/apidocs doc/
 ```
