@@ -21,6 +21,7 @@ docker push swissqr/swissqr
 Create new version tag
 ```
 docker image tag e2b962baf4cc swissqr/swissqr:1.07```
+```
 
 Push image to Dockerhub (only by swissqr user)
 ```
