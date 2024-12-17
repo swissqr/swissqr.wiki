@@ -23,7 +23,7 @@ Create new version tag
 docker image tag e2b962baf4cc swissqr/swissqr:1.07```
 ```
 
-Push image to Dockerhub (only by swissqr user)
+Push image with new Version Tag to Dockerhub 
 ```
 docker push swissqr/swissqr:1.07
 ```
