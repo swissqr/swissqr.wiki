@@ -6,11 +6,6 @@ Installieren Sie __Docker__, wenn Sie das noch nicht getan haben:  [Details find
 
 ## Starten des Containers
 
-### Direkt
-```
-docker run --name swissqr-service -p9990:9990 docker.swissqr.ch/swissqr
-```
-
 ### Mit Docker Compose
 
 Erstellen Sie eine __docker-compose.yml Datei__. Ersetzen Sie den Ziel Port (9999:__9990__) duch einen anderen, falls dieser Port auf Ihrer Maschine belegt ist.
@@ -42,6 +37,12 @@ Sie können den Service mit folgendem Befehl beenden
 ```
     docker compose down
 ``` 
+
+
+### Direkt
+```
+docker run --name swissqr-service -p9990:9990 docker.swissqr.ch/swissqr
+```
 
 ### Überprüfen der Funktionalität
 
