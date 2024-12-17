@@ -1,3 +1,7 @@
+# Preconditions
+
+Build the jar library first with Maven.
+
 # Build New Image
 
 Build a new local image swissqr/swissqr:latest
