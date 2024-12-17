@@ -3,8 +3,9 @@
 Build the jar library first with Maven: Check the date/time of the jar file in the docker directory to make sure that you use the latest updates.
 
 # Build New Image
+If you plan to push the image to your own Dockerhub account update the docker-compose.yml file and replace the swissqr use with your account: (e.g. yourid/swissqr)
 
-Build a new local image swissqr/swissqr:latest
+Build a new local image (e.g. swissqr/swissqr:latest)
 ```
 cd docker
 docker compose build
