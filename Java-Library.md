@@ -1,8 +1,3 @@
-<h3>Installation</h3>
-
-[Installieren sie die jar Bibiothek
-](https://github.com/swissqr/swissqr/packages/2348698)
-
 
 Im Folgenden finden Sie die Beispiele, die zeigen, wie Sie unsere <a href="/home/schnittstellen/java/">Java Bibliothek</a> benutzen:
 <h3>Content Objekte</h3>
