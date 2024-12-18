@@ -16,5 +16,5 @@ mvn install
 
 ```
 mvn javadoc:javadoc
-cp -r target/reports/apidocs doc/
+cp -r target/reports/apidocs docs/
 ```
