@@ -3,7 +3,8 @@
 [Installieren sie die jar Bibiothek
 ](https://github.com/swissqr/swissqr/packages/2348698)
 
-Hier finden Sie die Beispiele, die zeigen, wie Sie unsere <a href="/home/schnittstellen/java/">Java Bibliothek</a> benutzen:
+
+Im Folgenden finden Sie die Beispiele, die zeigen, wie Sie unsere <a href="/home/schnittstellen/java/">Java Bibliothek</a> benutzen:
 <h3>Content Objekte</h3>
 Content Objekte beschreiben den Barcode-Inhalt. Für jeden Barcodetyp gibt es eine separate Content Klasse, welches das Interface IContent implementiert.  Die "Content" Klasse für Swiss QR Codes lautet z.B. ContentBarcodeCH:
 <pre class="p1"><span class="Apple-tab-span">
