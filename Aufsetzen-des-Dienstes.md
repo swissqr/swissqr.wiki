@@ -14,7 +14,6 @@ Erstellen Sie eine __docker-compose.yml Datei__. Ersetzen Sie den Host Port (hos
 docker-compose.yml
 
 ```
-version: "3.0"
 services:
     swissqr-service:
       image: docker.swissqr.ch/swissqr
