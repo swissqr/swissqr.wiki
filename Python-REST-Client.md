@@ -150,7 +150,7 @@ paymentSlip
 
 Ein Beispiel in Französisch ohne Betrag:
 
-```
+```Python
 
 url     = '/service/simpleswissqr/paymentslip'
 headers = {'Accept': 'image/png', 'licenseKey' : '...'  }
@@ -172,8 +172,7 @@ payload = {
 requestPaymentSlip = requests.get(url, headers=headers, params=payload)
 paymentSlip = Image(data = requestPaymentSlip.content)
 
-paymentSlip
-
+```
 
 # EU Quick Response Codes
 
