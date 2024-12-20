@@ -31,9 +31,9 @@ Barcodes werden aus einem IContent Objekt  mit Hilfe der Klasse QRBarcode erst
 ```Java
   QRSwissBarcode bc = new QRSwissBarcode();
   BufferedImage image =  bc.createImage(content, "PNG");
- FileOutputStream fos = new FileOutputStream("test.png");
- ImageIO.write(image, "PNG", fos);
- fos.close();
+  FileOutputStream fos = new FileOutputStream("test.png");
+  ImageIO.write(image, "PNG", fos);
+  fos.close();
 ```
 
 Alternativ gibt es bei, den Content Objekten (z.B. QRSwissBarcode) die toBarcode() Hilfs-Methode mit welcher man das BufferedImage direkt aus dem Content Objekt erstellen kann.
@@ -41,8 +41,8 @@ Alternativ gibt es bei, den Content Objekten (z.B. QRSwissBarcode) die toBarcode
 ```Java
   BufferedImage image =  content.toBarcode( "PNG");
   FileOutputStream fos = new FileOutputStream("test.png");
- ImageIO.write(image, "PNG", fos);
- fos.close();
+  ImageIO.write(image, "PNG", fos);
+  fos.close();
 ```
 
 ### Zahlteil Erstellen
@@ -50,9 +50,9 @@ Alternativ gibt es bei, den Content Objekten (z.B. QRSwissBarcode) die toBarcode
 Sie können aus einem ContentBarcodeCH Objekt ebenfalls eine pdf Zahlteildatei generieren. Die relevante Kasse ist [PaymentSlipPDF](/apidocs/ch/swissqr/paymentslip/PaymentSlipPDF.html "class in ch.swissqr.paymentslip").
 
 ```Java
- PaymentSlipPDF ps = new PaymentSlipPDF(content, "de", PaymentSlipPDF.Format.A4, true);
-   ps.save(new File("zahlteil.pdf");
- ps.close();
+  PaymentSlipPDF ps = new PaymentSlipPDF(content, "de", PaymentSlipPDF.Format.A4, true);
+  ps.save(new File("zahlteil.pdf");
+  ps.close();
 ```
 
 Oder Sie können mit Streams arbeiten und das Ausgabe-Dateiformat angeben:
