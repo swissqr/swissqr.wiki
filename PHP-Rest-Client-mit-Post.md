@@ -1,8 +1,11 @@
-In diesem Blog demonstrieren wir den Zugriff auf unser <a href="/docs/" target="_blank" rel="noopener noreferrer">SwissQR REST API </a>mit php.
+In diesem Blog demonstrieren wir den Zugriff auf unser SwissQR REST API mit php.
 
 Dieser Blog behandelt den Zugriff von php via curl. Natürlich können auch komfortable Bibliotheken wie beispielsweise Httpful verwendet werden.
-<h3>Erstellen eines Zahlteils</h3>
-<pre>    &lt;?php
+
+### Example: Erstellen eines Zahlteils
+
+```PHP
+ <?php
     // put your code here
     try
     {
@@ -96,5 +99,5 @@ Dieser Blog behandelt den Zugriff von php via curl. Natürlich können auch komf
       // Es ist ein Fehler aufgetreten. Ueberpruefen Sie die Fehlermeldung
       trigger_error(sprintf('Curl failed with error #%d: %s', $e-&gt;getCode(), $e-&gt;getMessage()), E_USER_ERROR);
     }
-    ?&gt;
-</pre>
+?>
+```
