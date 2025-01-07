@@ -65,11 +65,15 @@ Ein Swiss QR Code kann dann wie folgt erstellt werden:
       // Es ist ein Fehler aufgetreten. Ueberpruefen Sie die Fehlermeldung
       trigger_error(sprintf('Curl failed with error #%d: %s', $e-&gt;getCode(), $e-&gt;getMessage()), E_USER_ERROR);
     }
-    ?&gt;
-</pre>
-<h3>Erstellen eines Zahlteils</h3>
+?>
+```
+
+### Example: Erstellen eines Zahlteils
+
 Die Erstellung eines Zahlteils ist identisch mit dem kleinen Unterschied, dass wir einen anderen Pfad angeben. Zusätzlich definieren wir die Sprache mit dem Parameter "language" und das Rückgabeformat mit dem Parameter "pageFormat".
-<pre>    &lt;?php
+
+```PHP
+<?php
     try
     {
       // GET-Anfrage zusammensetzen
@@ -132,3 +136,4 @@ Die Erstellung eines Zahlteils ist identisch mit dem kleinen Unterschied, dass w
       trigger_error(sprintf('Curl failed with error #%d: %s', $e-&gt;getCode(), $e-&gt;getMessage()), E_USER_ERROR);
     }
 ?>
+```
