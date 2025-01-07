@@ -2,7 +2,6 @@
 ## Webservices
 
 - [Quick Start / Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
-- [Bulk Operationen](https://github.com/swissqr/swissqr/wiki/Bulk-Processing)
 
 - Beispiele
 
@@ -12,6 +11,8 @@
   - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
   - [C++ REST Client](https://github.com/swissqr/swissqr/wiki/C---REST-Client)
   - [Pascal REST Client](https://github.com/swissqr/swissqr/wiki/Pascal-REST-Client)
+
+- [Bulk Operationen](https://github.com/swissqr/swissqr/wiki/Bulk-Processing)
 
 ## Java Library
 
