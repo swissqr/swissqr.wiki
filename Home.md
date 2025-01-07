@@ -3,7 +3,7 @@
 
 - [Quick Start / Aufsetzen der Webservices](https://github.com/swissqr/swissqr/wiki/Aufsetzen-des-Dienstes)
 
-- Beispiele
+- Beispiele for Einzelverarbeitung
 
   - [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
   - [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
