@@ -6,10 +6,10 @@
 
 - Beispiele
 
+  - [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
   - [Python REST Client](https://github.com/swissqr/swissqr/wiki/Python-REST-Client)
   - [Python REST Client (Andere Barcodes)](https://github.com/swissqr/swissqr/wiki/Python-REST-Client-2)
   - [Javascript REST Client](https://github.com/swissqr/swissqr/wiki/Javascript-REST-Client) 
-  - [Java REST Client](https://github.com/swissqr/swissqr/wiki/Java-REST-Client)
   - [C++ REST Client](https://github.com/swissqr/swissqr/wiki/C---REST-Client)
   - [Pascal REST Client](https://github.com/swissqr/swissqr/wiki/Pascal-REST-Client)
 
