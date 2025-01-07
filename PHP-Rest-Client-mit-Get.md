@@ -1,9 +1,14 @@
-In diesem Blog demonstrieren wir den Zugriff auf unser <a href="/docs/" target="_blank" rel="noopener noreferrer">SwissQR REST API </a>mit php.
+In diesem Blog demonstrieren wir den Zugriff auf unser SwissQR REST API mit php.
 
 Dieser Blog behandelt den Zugriff von php via curl. Natürlich können auch komfortable Bibliotheken wie beispielsweise Httpful verwendet werden.
-<h3>Erstellen eines Swiss QR Barcode</h3>
+
+### Example: Erstellen eines Swiss QR Barcode
+
 Ein Swiss QR Code kann dann wie folgt erstellt werden:
-<pre class="p1">    &lt;?php
+
+```PHP
+
+<?php
     try
     {
       // GET-Anfrage zusammensetzen
@@ -126,5 +131,4 @@ Die Erstellung eines Zahlteils ist identisch mit dem kleinen Unterschied, dass w
       // Es ist ein Fehler aufgetreten. Ueberpruefen Sie die Fehlermeldung
       trigger_error(sprintf('Curl failed with error #%d: %s', $e-&gt;getCode(), $e-&gt;getMessage()), E_USER_ERROR);
     }
-    ?&gt;
-</pre>
+?>
