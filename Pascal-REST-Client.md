@@ -1,4 +1,4 @@
-In diesem Blog demonstrieren wir den Zugriff auf unser <a href="/docs/" target="_blank" rel="noopener noreferrer">SwissQR REST API </a>mit Pascal.
+In diesem Blog demonstrieren wir den Zugriff auf unser SwissQR REST API mit Pascal.
 
 Dieser Blog behandelt den Zugriff von Pascal via libcurl. libcurl ist normalerweise bei modernen Linuxdistribution bereits installiert. Unter Microsoft Windows kann beispielsweise <a href="https://www.cygwin.com/" target="_blank" rel="noopener noreferrer">cygwin</a> verwendet werden.
 Als Binding zu libcurl verwenden wir in untenstehenden Beispiel <a href="http://curlpas.sourceforge.net/" target="_blank" rel="noopener noreferrer">curlpas</a>. Selbstverständlich können auch andere Bindings eingesetzt werden. Eine Liste finden Sie <a href="https://curl.haxx.se/libcurl/bindings.html" target="_blank" rel="noopener noreferrer">hier</a>.
