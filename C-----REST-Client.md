@@ -3,7 +3,7 @@ In diesem Blog demonstrieren wir den Zugriff auf unserSwissQR REST API C++.
 Dieser Blog behandelt den Zugriff von C++ via libcurl. libcurl ist normalerweise bei modernen Linuxdistribution bereits installiert. Unter Microsoft Windows kann beispielsweise <a href="https://www.cygwin.com/" target="_blank" rel="noopener noreferrer">cygwin</a> verwendet werden.
 Weitere Informationen zu libcurl finden Sie <a href="https://curl.haxx.se/libcurl/" target="_blank" rel="noopener noreferrer">hier</a>
 
-## Erstellen eines Zahlteils
+## Exammple: Erstellen eines Zahlteils
 
 ```C++
 
