@@ -2,8 +2,12 @@ In diesem Blog demonstrieren wir den Zugriff auf unser <a href="/docs/" target="
 
 Dieser Blog behandelt den Zugriff von C++ via libcurl. libcurl ist normalerweise bei modernen Linuxdistribution bereits installiert. Unter Microsoft Windows kann beispielsweise <a href="https://www.cygwin.com/" target="_blank" rel="noopener noreferrer">cygwin</a> verwendet werden.
 Weitere Informationen zu libcurl finden Sie <a href="https://curl.haxx.se/libcurl/" target="_blank" rel="noopener noreferrer">hier</a>
-<h3>Erstellen eines Zahlteils</h3>
-<pre>/*
+
+## Erstellen eines Zahlteils
+
+```C++
+
+/*
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
@@ -16,11 +20,11 @@ Weitere Informationen zu libcurl finden Sie <a href="https://curl.haxx.se/libcur
  * Created November 2017
  */
 
-#include &lt;cstdlib&gt;
-#include &lt;iostream&gt;
-#include &lt;curl/curl.h&gt;
-#include &lt;cstring&gt;
-#include &lt;string&gt;
+#include <cstdlib>
+#include <iostream>
+#include <curl/curl.h>
+#include <cstring>
+#include <string>
 
 using namespace std;
 
@@ -32,15 +36,15 @@ string urlEncode(string str) {
   char bufHex[10];
   int len = strlen(chars);
 
-  for (int i = 0; i &lt; len; i++) {
+  for (int i = 0; i < len; i++) {
     c = chars[i];
     ic = c;
-    if (isalnum(c) || c == '/' || c == '&amp;' || c == '=' || c == '-' || c == '_' || c == '.' || c == '~')
+    if (isalnum(c) || c == '/' || c == '&' || c == '=' || c == '-' || c == '_' || c == '.' || c == '~')
       new_str += c;
     else
     {
       sprintf(bufHex, "%X", c);
-      if (ic &lt; 16)
+      if (ic < 16)
         new_str += "%0";
       else
         new_str += "%";
@@ -77,11 +81,11 @@ int main(int argc, char** argv) {
   int i;
   string paramString = "", encodedString="";
 
-  for (i = 0; i &lt; paramsSize; i++)
+  for (i = 0; i < paramsSize; i++)
   {
     paramString = paramString + params[i] + "=" + values[i];
-    if (i &lt; (paramsSize - 1))
-      paramString = paramString + "&amp;";
+    if (i < (paramsSize - 1))
+      paramString = paramString + "&";
   }
   encodedString=urlEncode(paramString);
   encodedString="https://swissqr.ch/service/simpleswissqr/paymentslip?"+encodedString;
@@ -109,3 +113,12 @@ int main(int argc, char** argv) {
     /* Check for errors */
     if (res != CURLE_OK)
       fprintf(stderr, "call to swissqr-service failed: %s\n", curl_easy_strerror(res));
+
+    /* always cleanup */
+    curl_easy_cleanup(curl);
+    fclose(file);
+  }
+  curl_global_cleanup();
+  return 0;
+}
+```
